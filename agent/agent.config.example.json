@@ -1,0 +1,10 @@
+{
+  "server": "http://192.168.56.1:8765",
+  "token": "change-me",
+  "interval_s": 10,
+  "bypass_proxy": true,
+  "watch": [
+    { "name": "myapp", "log_glob": "C:\\MyApp\\Logs\\*.log", "log_lines": 200 },
+    { "name": "worker" }
+  ]
+}

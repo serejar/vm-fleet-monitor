@@ -1,0 +1,9 @@
+# local configs hold tokens
+server/config.json
+agent/agent.config.json
+# runtime data
+*.db
+*.db-shm
+*.db-wal
+*.log
+__pycache__/
